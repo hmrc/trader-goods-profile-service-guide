@@ -43,7 +43,7 @@ GEM
     fast_blank (1.0.1)
     fastimage (2.2.7)
     ffi (1.15.5)
-    govuk_tech_docs (3.4.0)
+    govuk_tech_docs (5.2.1)
       autoprefixer-rails (~> 10.2)
       chronic (~> 0.10.2)
       haml (< 6.0.0)
