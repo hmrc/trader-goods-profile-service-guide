@@ -12,3 +12,6 @@ gem 'tzinfo-data', platforms: [:mswin, :mingw, :jruby]
 gem 'govuk_tech_docs'
 
 gem 'thin', '~> 1.8.0'
+
+#Maintain compatability with ActiveSupport 7.0
+gem 'json', '~> 2.0'
